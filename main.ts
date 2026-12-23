@@ -23,6 +23,9 @@
 // about 8.7% there), which is exactly where oversold snaps pay: the bot
 // buys dips and banks the bounce instead of riding the trend down.
 //
+// Entered for u-anhtan7d123-hourly-solana-trading-c7512e04 (top 5,
+// beat buy-and-hold); same bars-replay template and dev window as the
+// 8d67937f entry, so the dev-tuned thresholds transfer unchanged.
 // Tuned on the published dev window only (grade-local, docker): RSI <= 25
 // with a +12% take-profit beat RSI <= 30 / +15% (+171.66 vs +100.02 USDC)
 // and RSI <= 35 (+34.56). The final window is recorded after entries
